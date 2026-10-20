@@ -1,0 +1,14 @@
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.AssemblyInfoInputs.cache
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.AssemblyInfo.cs
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.csproj.CoreCompileInputs.cache
+C:\Users\stu2000\freelanceproject\bin\Debug\net10.0\freelanceproject.exe
+C:\Users\stu2000\freelanceproject\bin\Debug\net10.0\freelanceproject.deps.json
+C:\Users\stu2000\freelanceproject\bin\Debug\net10.0\freelanceproject.runtimeconfig.json
+C:\Users\stu2000\freelanceproject\bin\Debug\net10.0\freelanceproject.dll
+C:\Users\stu2000\freelanceproject\bin\Debug\net10.0\freelanceproject.pdb
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.dll
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\refint\freelanceproject.dll
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.pdb
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\freelanceproject.genruntimeconfig.cache
+C:\Users\stu2000\freelanceproject\obj\Debug\net10.0\ref\freelanceproject.dll
